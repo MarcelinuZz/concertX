@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/screen_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingStart="8dp" android:paddingEnd="12dp" android:minHeight="60dp">
+        <ImageView android:id="@+id/back_button" android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_back"
+            android:contentDescription="@string/back" android:clickable="true" android:focusable="true" />
+        <TextView style="@style/ConcertX.Heading" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="@string/concert_detail" />
+        
+    </LinearLayout>
+    <ScrollView android:id="@+id/detail_scroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="18dp" android:paddingBottom="20dp">
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="15dp" app:strokeWidth="0dp">
+                <ImageView android:id="@+id/detail_poster" android:layout_width="match_parent" android:layout_height="184dp" android:scaleType="centerCrop" />
+            </com.google.android.material.card.MaterialCardView>
+            <TextView style="@style/ConcertX.Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/detail_title" android:layout_marginTop="14dp" android:textSize="27sp" />
+            <TextView style="@style/ConcertX.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/detail_place" android:layout_marginTop="7dp" />
+            <TextView style="@style/ConcertX.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/detail_date" android:layout_marginTop="3dp" />
+            <TextView style="@style/ConcertX.Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/about_concert" android:layout_marginTop="15dp" />
+            <TextView style="@style/ConcertX.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/detail_description" android:layout_marginTop="4dp" />
+            <TextView style="@style/ConcertX.Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/buy_section" android:layout_marginTop="14dp" />
+            <TextView style="@style/ConcertX.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/detail_price" android:layout_marginTop="3dp" android:textColor="@color/accent" />
+            <TextView style="@style/ConcertX.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/detail_stock" android:layout_marginTop="2dp" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:labelFor="@id/buy_quantity" android:text="@string/quantity" android:textColor="@color/ink" android:textSize="14sp" android:fontFamily="sans-serif-medium" android:layout_marginTop="13dp" />
+        <EditText android:id="@+id/buy_quantity" style="@style/ConcertX.Input" android:inputType="number" android:layout_marginTop="5dp" android:imeOptions="actionDone" android:importantForAutofill="no" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/buy_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:text="@string/buy" android:layout_marginTop="7dp" android:enabled="false" />
+            <TextView style="@style/ConcertX.Heading" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/venue_location" android:layout_marginTop="13dp" />
+            <TextView style="@style/ConcertX.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/map_venue" android:layout_marginTop="3dp" />
+            <TextView style="@style/ConcertX.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/map_coordinates" />
+            <androidx.fragment.app.FragmentContainerView android:id="@+id/map_container" android:layout_width="match_parent" android:layout_height="205dp"
+                android:layout_marginTop="8dp" android:visibility="gone" android:background="@color/surface_variant" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/open_google_maps" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:text="@string/open_google_maps" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_marginTop="7dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/screen_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToPadding="false" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_vertical"
+        android:focusableInTouchMode="true" android:paddingHorizontal="26dp" android:paddingVertical="25dp">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <ImageView android:layout_width="38dp" android:layout_height="38dp" android:src="@drawable/ic_concertx" android:importantForAccessibility="no" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:text="@string/brand" android:textSize="23sp" android:fontFamily="sans-serif-medium" android:textColor="@color/accent" />
+        </LinearLayout>
+        <TextView style="@style/ConcertX.Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/login_title" android:layout_marginTop="23dp" />
+        <TextView style="@style/ConcertX.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/login_description" android:layout_marginTop="8dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:labelFor="@id/login_username" android:text="@string/username" android:textColor="@color/ink" android:textSize="14sp" android:fontFamily="sans-serif-medium" android:layout_marginTop="13dp" />
+        <EditText android:id="@+id/login_username" style="@style/ConcertX.Input" android:inputType="text" android:layout_marginTop="5dp" android:autofillHints="username" android:imeOptions="actionNext" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:labelFor="@id/login_password" android:text="@string/password" android:textColor="@color/ink" android:textSize="14sp" android:fontFamily="sans-serif-medium" android:layout_marginTop="13dp" />
+        <EditText android:id="@+id/login_password" style="@style/ConcertX.Input" android:inputType="textPassword" android:layout_marginTop="5dp" android:autofillHints="password" android:imeOptions="actionDone" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/login_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:text="@string/log_in" android:layout_marginTop="19dp" />
+        <TextView android:id="@+id/open_register" style="@style/ConcertX.Link" android:text="@string/open_register" android:layout_marginTop="4dp" android:layout_gravity="center_horizontal" />
+    </LinearLayout>
+</ScrollView>

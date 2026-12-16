@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/home_section" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginStart="18dp" android:layout_marginTop="14dp">
+            <ImageView android:layout_width="38dp" android:layout_height="38dp" android:src="@drawable/ic_concertx" android:importantForAccessibility="no" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:text="@string/brand" android:textSize="23sp" android:fontFamily="sans-serif-medium" android:textColor="@color/accent" />
+        </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingStart="22dp" android:paddingEnd="12dp" android:minHeight="60dp">
+        
+        <TextView style="@style/ConcertX.Title" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="@string/discover" />
+        <ImageView android:id="@+id/open_search" android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_search"
+            android:contentDescription="@string/search" android:clickable="true" android:focusable="true" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/concert_list" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false" android:paddingHorizontal="18dp" android:paddingTop="5dp" android:paddingBottom="10dp" />
+        <ProgressBar android:id="@+id/concert_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:contentDescription="@string/loading_concerts" android:visibility="gone" />
+        <LinearLayout android:id="@+id/concert_state" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="center" android:gravity="center" android:orientation="vertical" android:paddingHorizontal="24dp" android:visibility="gone">
+            <TextView style="@style/ConcertX.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/concert_message" android:gravity="center" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/retry_concerts" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/retry" style="@style/Widget.Material3.Button.TextButton" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

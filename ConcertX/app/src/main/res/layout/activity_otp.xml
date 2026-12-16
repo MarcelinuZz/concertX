@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/screen_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToPadding="false" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_vertical"
+        android:focusableInTouchMode="true" android:paddingHorizontal="26dp" android:paddingVertical="25dp">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <ImageView android:layout_width="38dp" android:layout_height="38dp" android:src="@drawable/ic_concertx" android:importantForAccessibility="no" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="7dp" android:text="@string/brand" android:textSize="23sp" android:fontFamily="sans-serif-medium" android:textColor="@color/accent" />
+        </LinearLayout>
+        <TextView style="@style/ConcertX.Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/otp_title" android:layout_marginTop="23dp" />
+        <TextView style="@style/ConcertX.Body" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/otp_description" android:layout_marginTop="8dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:labelFor="@id/otp_code" android:text="@string/otp_hint" android:textColor="@color/ink" android:textSize="14sp" android:fontFamily="sans-serif-medium" android:layout_marginTop="13dp" />
+        <EditText android:id="@+id/otp_code" style="@style/ConcertX.Input" android:inputType="number" android:layout_marginTop="5dp" android:maxLength="6" android:imeOptions="actionDone" android:autofillHints="smsOTP" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/submit_otp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:text="@string/submit_otp" android:layout_marginTop="19dp" />
+        <TextView android:id="@+id/resend_code" style="@style/ConcertX.Link" android:text="@string/resend_code" android:layout_marginTop="5dp" android:layout_gravity="center_horizontal" />
+        <TextView android:id="@+id/cancel_otp" style="@style/ConcertX.Link" android:text="@string/cancel_otp" android:layout_gravity="center_horizontal" />
+    </LinearLayout>
+</ScrollView>
